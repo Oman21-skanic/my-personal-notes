@@ -79,7 +79,7 @@ class App extends React.Component {
     return (
       <div className="note-app" data-testid="note-app">
         <div className="note-app__header" data-testid="note-app-header">
-          <h1>Notes</h1>
+          <h1>Bila Notes</h1>
           <NoteSearch
             keyword={searchKeyword}
             onSearch={this.onSearchHandler}
